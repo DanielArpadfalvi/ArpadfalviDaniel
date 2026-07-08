@@ -1,0 +1,7 @@
+{
+  "accounts": [
+    {"username": "pelda_peter_official", "name": "Példa Péter", "party": "Minta Párt"},
+    {"username": "teszt_timea", "name": "Teszt Tímea", "party": "Demo Szövetség"}
+  ],
+  "_megjegyzes": "Ide vedd fel a ténylegesen figyelt politikusi fiókokat. A mellékelt nevek kitaláltak, a mock demóhoz tartoznak."
+}
